@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>GoDari - Kantin Digital</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <div class="brand"><span>🍱</span> GoDari</div>
+    <ul>
+      <li><a href="#" onclick="navigate('home')">Beranda</a></li>
+      <li><a href="#" onclick="navigate('dashboard')">Dashboard</a></li>
+      <li><a href="#" onclick="navigate('pay')">Bayar</a></li>
+      <li><a href="#" onclick="navigate('progress')">Progress</a></li>
+    </ul>
+  </nav>
+
+  <!-- Landing Home -->
+  <section id="home" class="page active">
+    <div class="landing">
+      <div class="left">
+        <h1>Selamat Datang di <span class="pink">GoDari</span>!</h1>
+        <p>Kantin Digital Modern yang memudahkanmu! Cari makanan favoritmu dengan mudah, bayar cashless, dan nikmati pengalaman dalam website ini 🤩</p>
+        <button onclick="navigate('dashboard')">Pesan Sekarang</button>
+      </div>
+      <div class="right">
+        <div class="food-gallery">
+          <img src="nasgor.jpg" alt="Nasi Goreng"/>
+          <img src="mie ayam.jpg" alt="Mie Ayam"/>
+          <img src="sate ayam.jpeg" alt="Sate Ayam"/>
+          <img src="aygep.jpg" alt="Ayam Geprek"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard/Menu -->
+  <section id="dashboard" class="page">
+    <h2>Menu Makanan</h2>
+    <div class="dashboard">
+      <input type="text" id="searchBar" placeholder="Cari makanan favoritmu..." oninput="searchMenu()"/>
+      <div id="menu-list" class="menu-list"></div>
+    </div>
+  </section>
+
+  <!-- Pembayaran -->
+  <section id="pay" class="page">
+    <h2>Pembayaran M-Banking</h2>
+    <div id="pay-content"></div>
+  </section>
+
+  <!-- Progress -->
+  <section id="progress" class="page">
+    <h2>Progress Pesanan</h2>
+    <div id="progress-content"></div>
+  </section>
+
+  <footer>
+    &copy; 2025 GoDari • Kantin Digital | Made with <span style="color:#ff62a6;font-size:1.2em;">&#10084;</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
